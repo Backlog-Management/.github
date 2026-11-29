@@ -27,19 +27,26 @@ Maintain backlog lists of movies, television shows, and other media types. Can a
 **Required Features**
 
 1. Create backlog lists limited to a given type of media
-2. Search APIs for items.
-3. Add items from APIs to user-created/locally stored backlog lists.
-4. Users can create accounts
-5. Users can check items off of backlog lists to indicate that they've been finished  
+2. Create lists of movies
+3. Create lists of TV shows
+4. Create lists of books
+5. Search APIs for items.
+6. Add items from APIs to user-created/locally stored backlog lists.
+7. Users can check items off of backlog lists to indicate that they've been finished  
 
 **Optional Features**
 
-1. Rate recommendations
-2. Comment on other users' lists
-3. Multiple lists per media type
+1. Multiple lists per media type
+2. Track cyclical (weekly/monthly/yearly) milestones for checking items off of backlog lists.
+3. Users can create accounts
 4. View other users' lists
 5. Add recommendations to other users' lists
-6. Track cyclical (weekly/monthly/yearly) milestones for checking items off of backlog lists.
+6. Rate recommendations
+7. Comment on other users' lists
+   
+   
+    
+
 
 ### 2. Screen Archetypes
 
