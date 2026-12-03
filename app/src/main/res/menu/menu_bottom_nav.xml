@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menuLists"
+        android:icon="@drawable/checklist_icon"
+        android:title="@string/menu_lists" />
+    <item
+        android:id="@+id/menuAdd"
+        android:icon="@drawable/add_icon"
+        android:title="@string/menu_add" />
+    <item
+        android:id="@+id/menuMilestones"
+        android:icon="@drawable/milestone_icon"
+        android:title="@string/menu_milestones" />
+
+</menu>
