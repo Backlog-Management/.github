@@ -27,6 +27,7 @@ class MainActivity : AppCompatActivity() {
 
         }
 
+
         bottomNav = binding.rlBottomNav
         val fragmentManager: FragmentManager = supportFragmentManager
         val homeFragment: Fragment = HomeFragment()
